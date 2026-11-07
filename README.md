@@ -9,6 +9,5 @@ machine-learning systems where perception, language, and action meet.
 
 - **Programming:** Python
 - **Deep learning:** PyTorch, Torchvision
-- **Privacy-preserving ML:** TenSEAL, CKKS
 - **Robot simulation:** MuJoCo, `dm_control`
 - **Development:** Linux/WSL2, Conda, CUDA, Git
