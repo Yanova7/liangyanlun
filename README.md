@@ -1,4 +1,4 @@
-# Hi, I'm Yanlun Liang
+# Hi, I'm Yanova7
 
 Undergraduate student in Computer Science at Huazhong University of Science
 and Technology (HUST), with a strong interest in large language models,
